@@ -16,7 +16,7 @@
 Нужен Python 3.10 или новее.
 
 ```bash
-git clone <адрес репозитория> llm-bench
+git clone https://github.com/Expl0iD-Dev-Team/llm-bench.git
 cd llm-bench
 python3 -m venv .venv
 .venv/bin/pip install .
